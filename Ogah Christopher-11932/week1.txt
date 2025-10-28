@@ -1,0 +1,5 @@
+Software Engineering is the systematic application of
+ engineering principles to the design, development, testing, 
+ deployment, and maintenance of software systems.
+It involves using structured methods, tools, and techniques to 
+ensure that software is reliable, efficient, scalable, and meets user requirements
